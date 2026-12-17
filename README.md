@@ -1,2 +1,2 @@
 # statistics-probability
-A quick guide in Statistics and Probability
+A quick guide Statistics and Probability
